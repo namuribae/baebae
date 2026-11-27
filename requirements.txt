@@ -1,0 +1,5 @@
+streamlit>=1.37,<2
+pymupdf>=1.24,<2
+pandas>=2.1,<3
+openpyxl>=3.1,<4
+google-genai>=1.0,<2
